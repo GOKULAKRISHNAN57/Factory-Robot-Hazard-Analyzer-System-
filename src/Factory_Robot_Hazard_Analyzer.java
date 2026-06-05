@@ -4,8 +4,8 @@ public class Factory_Robot_Hazard_Analyzer {
 
         // main → entry point
 
-        System.out.println("Factory Robot Hazard Analyzer");
         // UC1 → display message
+        System.out.println("Factory Robot Hazard Analyzer");
 
     }
 
